@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dashboard Admin - SIKAMER</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="admin-page">
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="side-brand"><span class="brand-mark">♧</span> SIKAMER</div>
+        <a class="side-link active" href="admin.html">⌂ &nbsp; Dashboard</a>
+        <a class="side-link" href="#data">▤ &nbsp; Data Wilayah (CRUD)</a>
+        <a class="side-link" href="peta.html">♧ &nbsp; Peta Interaktif</a>
+        <a class="side-link" href="#pengguna">♙ &nbsp; Kelola Pengguna</a>
+        <a class="side-link side-bottom" href="#" id="logoutBtn">⇥ &nbsp; Keluar</a>
+      </aside>
+      <main class="dash-main">
+        <header class="dash-head">
+          <h2>Dashboard Admin</h2>
+          <span class="user-chip" id="adminGreeting">♙ &nbsp; Admin</span>
+        </header>
+        <section class="dash-content">
+          <div class="dash-stats">
+            <article class="stat-card">
+              <div class="stat-icon">♧</div>
+              <div>
+                <strong><span>190</span> Total Wilayah</strong><small>Distrik &amp; Administrasi</small>
+              </div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon">⌂</div>
+              <div>
+                <strong><span>179</span> Kampung</strong><small>Data Terintegrasi</small>
+              </div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon">♙</div>
+              <div>
+                <strong><span>11</span> Kelurahan</strong><small>Data Terpadu</small>
+              </div>
+            </article>
+          </div>
+          <section class="panel" id="data">
+            <div class="panel-head">
+              <h2>Data Wilayah</h2>
+              <button class="btn admin-add" id="addBtn">＋ Tambah Wilayah Baru</button>
+            </div>
+            <input class="search table-search" id="tableSearch" placeholder="⌕  Cari Wilayah..." aria-label="Cari wilayah" />
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Nama Wilayah</th>
+                    <th>Distrik</th>
+                    <th>Status</th>
+                    <th>Luas (km²)</th>
+                    <th>Penduduk</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+            <p class="notice" id="tableNotice">Menghubungkan ke Cloud Firestore...</p>
+          </section>
+          <section class="panel users-panel" id="pengguna">
+            <h2>Kelola Pengguna</h2>
+            <p>Pengelolaan akun pengguna terhubung ke Firebase Authentication (admin@sikamer.local &amp; masyarakat@sikamer.local).</p>
+          </section>
+        </section>
+      </main>
+    </div>
+    <div class="modal" id="modal">
+      <form class="modal-card" id="areaForm">
+        <h3 id="modalTitle">Tambah Wilayah</h3>
+        <input type="hidden" id="areaId" />
+        <input class="field" id="areaName" placeholder="Nama wilayah" required />
+        <input class="field" id="areaDistrict" placeholder="Distrik" required />
+        <select class="field" id="areaStatus">
+          <option>Kampung</option>
+          <option>Kelurahan</option>
+        </select>
+        <input class="field" id="areaSize" type="number" step="0.01" placeholder="Luas wilayah (km²)" required />
+        <input class="field" id="areaPopulation" type="number" placeholder="Jumlah penduduk" required />
+        <div class="modal-actions">
+          <button type="button" class="outline-btn" id="cancelBtn">Batal</button>
+          <button class="btn green" type="submit">Simpan</button>
+        </div>
+      </form>
+    </div>
+    <script src="qgis/data/PetaMeraukeFinal_1.js"></script>
+    <script src="assets/js/firebase-config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

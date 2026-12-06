@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Statistik - SIKAMER</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">♧</span
+        ><span
+          ><b>SIKAMER</b><small>Sistem Informasi Kependudukan<br />Kampung dan Kelurahan Merauke</small></span
+        ></a
+      >
+      <nav class="nav">
+        <a href="index.html">Beranda</a><a href="peta.html">Peta Wilayah</a><a class="active" href="statistik.html">Statistik</a><a href="index.html#layanan">Layanan</a><a href="index.html#tentang">Tentang Kami</a
+        ><a class="outline-btn orange" href="login.html">♙ Masuk / Login</a>
+      </nav>
+      <button class="mobile-toggle" aria-label="Buka menu">☰</button>
+    </header>
+    <main class="content-page">
+      <p class="eyebrow">STATISTIK KEPENDUDUKAN</p>
+      <h1>Statistik Wilayah Kabupaten Merauke</h1>
+      <p class="lead">Informasi jumlah kampung dan kelurahan berdasarkan 190 fitur batas administrasi pada data peta SIKAMER.</p>
+      <section class="stats stats-page">
+        <article class="stat-card">
+          <div class="stat-icon">♧</div>
+          <div>
+            <strong><span>190</span> Wilayah</strong><small>Distrik &amp; Administrasi</small>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon">⌂</div>
+          <div>
+            <strong><span>179</span> Kampung</strong><small>Data Terintegrasi</small>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon">♙</div>
+          <div>
+            <strong><span>11</span> Kelurahan</strong><small>Data Terpadu</small>
+          </div>
+        </article>
+      </section>
+      <section class="panel chart-panel">
+        <h2>Komposisi Wilayah</h2>
+        <div class="bar-row">
+          <span>Kampung</span>
+          <div class="bar-track"><i style="width: 94.21%"></i></div>
+          <b>179</b>
+        </div>
+        <div class="bar-row">
+          <span>Kelurahan</span>
+          <div class="bar-track"><i style="width: 5.79%"></i></div>
+          <b>11</b>
+        </div>
+        <p class="notice">Sumber: atribut layer PetaMeraukeFinal_1 hasil ekspor QGIS2Web. Jumlah penduduk ditampilkan per wilayah pada detail peta; total agregat perlu validasi sebelum dipublikasikan.</p>
+        <a class="btn green" href="peta.html">Jelajahi Peta Wilayah</a>
+      </section>
+    </main>
+    <script src="assets/js/firebase-config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

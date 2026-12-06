@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Masuk - SIKAMER</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="login-page pattern">
+    <header class="topbar">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">♧</span
+        ><span
+          ><b>SIKAMER</b><small>Sistem Informasi Kependudukan<br />Kampung dan Kelurahan Merauke</small></span
+        ></a
+      >
+      <nav class="nav"><a href="index.html">Beranda</a><a href="peta.html">Peta Wilayah</a><a href="statistik.html">Statistik</a><a href="index.html#layanan">Layanan</a><a href="index.html#tentang">Tentang Kami</a></nav>
+      <button class="mobile-toggle" aria-label="Buka menu">☰</button>
+    </header>
+    <main class="login-wrap">
+      <form class="login-card" id="loginForm">
+        <div class="brand brand-center"><span class="brand-mark">♧</span><b>SIKAMER</b></div>
+        <h1>Masuk ke SIKAMER</h1>
+        <p>Silakan masuk menggunakan akun Admin<br />atau Masyarakat</p>
+        <label class="sr-only" for="username">Email atau Nama Pengguna</label>
+        <input class="field" id="username" autocomplete="username" placeholder="✉  Email atau Nama Pengguna" required />
+        <label class="sr-only" for="password">Kata Sandi</label>
+        <div class="password-wrap">
+          <input class="field" id="password" type="password" autocomplete="current-password" placeholder="♙  Kata Sandi" required />
+          <button type="button" class="password-toggle" id="togglePassword" aria-label="Tampilkan kata sandi">◉</button>
+        </div>
+        <button class="btn green login-submit" type="submit">Masuk</button>
+        <a class="muted-link" href="index.html">Kembali ke Beranda</a>
+        <div class="login-error" id="loginError" role="alert" hidden></div>
+      </form>
+    </main>
+    <script src="assets/js/firebase-config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

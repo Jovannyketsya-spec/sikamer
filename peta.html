@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Peta Wilayah - SIKAMER</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="map-page">
+    <header class="map-top">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">♧</span
+        ><span
+          ><b>SIKAMER</b><small>Sistem Informasi Kependudukan<br />Kampung dan Kelurahan Merauke</small></span
+        ></a
+      >
+      <div class="map-tools">
+        <input class="search" id="placeSearch" placeholder="Cari nama kampung atau kelurahan..." aria-label="Cari nama kampung atau kelurahan" />
+        <select class="search district-filter" id="districtFilter" aria-label="Filter Distrik">
+          <option value="">Filter Distrik</option>
+        </select>
+        <a class="outline-btn orange" href="login.html">♙ Masyarakat</a>
+        <a class="logout-round" href="index.html" title="Kembali ke beranda">↪</a>
+      </div>
+    </header>
+    <main class="map-layout">
+      <iframe
+        class="map-frame"
+        id="mainMap"
+        src="./qgis/index.html"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+        title="Peta interaktif wilayah Kabupaten Merauke"
+      ></iframe>
+      <aside class="map-side">
+        <div class="detail-label">Detail Wilayah</div>
+        <h2 id="detailName">Pilih wilayah pada peta</h2>
+        <div class="detail-row"><span>▧ &nbsp; Distrik</span><b id="detailDistrict">—</b></div>
+        <div class="detail-row"><span>▣ &nbsp; Status</span><b id="detailStatus">—</b></div>
+        <div class="detail-row"><span>♧ &nbsp; Luas Wilayah</span><b id="detailArea">—</b></div>
+        <div class="detail-row"><span>♙ &nbsp; Jumlah Penduduk</span><b id="detailPopulation">—</b></div>
+        <div class="detail-actions">
+          <a class="outline-btn" href="statistik.html">Lihat Statistik</a>
+          <button class="btn" id="showRoute" type="button">Tampilkan Rute</button>
+        </div>
+        <p class="notice" id="mapMessage">Pilih salah satu wilayah pada peta untuk melihat detailnya.</p>
+      </aside>
+    </main>
+    <script src="assets/js/firebase-config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

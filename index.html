@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SIKAMER - Sistem Informasi Kependudukan Kampung dan Kelurahan Merauke</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="home-page">
+    <header class="topbar">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">♧</span
+        ><span
+          ><b>SIKAMER</b><small>Sistem Informasi Kependudukan<br />Kampung dan Kelurahan Merauke</small></span
+        ></a
+      >
+      <nav class="nav">
+        <a class="active" href="index.html">Beranda</a><a href="peta.html">Peta Wilayah</a><a href="statistik.html">Statistik</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a
+        ><a class="outline-btn orange" href="login.html">♙ Masuk / Login</a>
+      </nav>
+      <button class="mobile-toggle" aria-label="Buka menu">☰</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Pemetaan &amp; Informasi Kependudukan Kampung dan Kelurahan Merauke</h1>
+          <p>Akses data kependudukan, pemetaan wilayah, dan statistik kependudukan Kampung dan Kelurahan Merauke secara terintegrasi, transparan, dan akurat.</p>
+          <div class="hero-actions"><a class="btn" href="peta.html">♧ Jelajahi Peta Interaktif</a><a class="outline-btn" href="statistik.html">Lihat Statistik</a></div>
+        </div>
+        <div class="map-preview"><iframe title="Peta wilayah Kabupaten Merauke" src="qgis/index.html" loading="eager"></iframe></div>
+      </section>
+      <section class="stats home-stats">
+        <article class="stat-card">
+          <div class="stat-icon">♧</div>
+          <div>
+            <strong><span>190</span> Wilayah</strong><small>Distrik &amp; Administrasi</small>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon">⌂</div>
+          <div>
+            <strong><span>179</span> Kampung</strong><small>Data Terintegrasi</small>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon">♙</div>
+          <div>
+            <strong><span>11</span> Kelurahan</strong><small>Data Terpadu</small>
+          </div>
+        </article>
+      </section>
+      <section class="info-section" id="layanan">
+        <p class="eyebrow">LAYANAN SIKAMER</p>
+        <h2>Layanan</h2>
+        <div class="info-grid">
+          <a class="info-card" href="peta.html"
+            ><b>♧ Peta Wilayah</b>
+            <p>Menampilkan peta interaktif kampung dan kelurahan di Kabupaten Merauke.</p></a
+          ><a class="info-card" href="statistik.html"
+            ><b>▥ Statistik</b>
+            <p>Menampilkan ringkasan data 190 wilayah, 179 kampung, dan 11 kelurahan.</p></a
+          ><a class="info-card" href="login.html"
+            ><b>♙ Masuk / Login</b>
+            <p>Akses Admin dan Masyarakat sesuai akun yang digunakan.</p></a
+          >
+        </div>
+      </section>
+      <section class="info-section about" id="tentang">
+        <p class="eyebrow">TENTANG KAMI</p>
+        <h2>Tentang SIKAMER</h2>
+        <p>SIKAMER (Sistem Informasi Kependudukan Kampung dan Kelurahan Merauke) merupakan portal informasi kependudukan yang menyajikan data wilayah, peta administrasi, dan statistik kampung serta kelurahan di Kabupaten Merauke.</p>
+      </section>
+    </main>
+    <footer>© 2026 SIKAMER · Sistem Informasi Kependudukan Kampung dan Kelurahan Merauke</footer>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
