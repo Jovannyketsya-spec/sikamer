@@ -13,9 +13,12 @@ Halaman:
 - statistik.html: Statistik
 - admin.html: Dashboard Admin dan CRUD demo
 
-Akun DEMO lokal:
-Admin: admin / sikamer123
-Masyarakat: masyarakat / masyarakat123
+SIKAMER - Sistem Informasi Kependudukan Kampung dan Kelurahan Kabupaten Merauke
+Terintegrasi dengan Firebase Authentication & Cloud Firestore.
+
+Akun Login (Firebase Auth):
+Admin: admin@sikamer.local (atau admin) / sikamer123
+Masyarakat: masyarakat@sikamer.local (atau masyarakat) / masyarakat123
 
 Catatan:
 - Data batas wilayah asli dan library QGIS2Web dipertahankan pada folder qgis.
